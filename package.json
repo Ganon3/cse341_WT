@@ -1,0 +1,47 @@
+{
+  "name": "cse341_wt",
+  "version": "1.0.0",
+  "description": "my water tower project",
+  "author": "Fuad J Torres",
+  "main": "server.js",
+  "repository": {
+    "type": "git",
+    "url": "cse341_wt"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon server.js",
+    "start-prod": "node server.js",
+    "debug": "node --inspect-brk server.js",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --ext .js --fix",
+    "format": "prettier --write .",
+    "swagger": "node swagger.js",
+    "clean-install": "rimraf node_modules package-lock.json && npm install"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mongodb": "^6.20.0",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.38.0",
+    "eslint": "^9.38.0",
+    "globals": "^16.4.0",
+    "nodemon": "^3.1.10",
+    "prettier": "^3.6.2",
+    "rimraf": "^6.0.1",
+    "swagger-autogen": "^2.23.7"
+  },
+  "prettier": {
+    "semi": true,
+    "tabWidth": 2,
+    "printWidth": 100,
+    "singleQuote": true,
+    "trailingComma": "none",
+    "jsxBracketSameLine": true
+  }
+}
